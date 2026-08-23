@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background-color: #f5f5f5;
+}
+
+nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100vh;
+    background: #1e3a5f;          
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    padding: 0 15px;
+}
+.logo a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.logo a:hover {
+    color: #00adb5;
+    cursor: pointer;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;                     
+    list-style: none;
+    width: 100%;
+    padding: 0 15px;
+}
+
+.menu li {
+    width: 100%;
+}
+
+.menu a {
+    color: white;                      
+    font-size: 16px;
+    display: block;
+    padding: 12px 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: rgba(0, 173, 181, 0.3);
+    color: #00adb5;
+}
+
+
+.header {
+    position: absolute;
+    top: 20px;
+    left: 220px;
+    right: 0;
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #1e3a5f;
+    font-weight: bold;
+}
+
+/* Main Container */
+main.flex-container {
+    margin-left: 200px;
+    padding: 120px 40px 40px 40px;
+    width: calc(100% - 200px);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    justify-items: center;
+    align-items: start;
+}
+
+.card-layer {
+    width: 100%;
+    max-width: 280px;
+    perspective: 1000px;
+}
+
+.card-main {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.card-main img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-main h2 {
+    font-size: 18px;
+    color: #1e3a5f;
+    margin: 10px 0;
+}
+
+.card-main p {
+    font-size: 20px;
+    color: #ff6b6b;
+}
+
+.card-main button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.card-main button:hover {
+    background-color: #008a90;
+    transform: scale(1.05);
+}
+
+@media (max-width: 1200px) {
+    main.flex-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        width: 150px;
+    }
+
+    main.flex-container {
+        margin-left: 150px;
+        width: 50%;
+        grid-template-columns: 1fr;
+        padding: 100px 20px 20px 20px;
+    }
+
+    .header {
+        left: 170px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        flex-direction: column;
+    }
+
+    nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    main.flex-container {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .header {
+        position: relative;
+        left: 0;
+        top: 0;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        flex-direction: column;
+    }
+
+    nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    main.flex-container {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .header {
+        position: relative;
+        left: 0;
+        top: 0;
+        padding: 10px;
+    }
+}
