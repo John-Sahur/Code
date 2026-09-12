@@ -10,21 +10,197 @@
 
     <nav>
    
-        <div class="logo"><a href="#">Thực đơn</a></div>
+        <div class="logo"><a class="menu-link" href="#thuc-don" data-target="thuc-don">Thực đơn</a></div>
         
   
         <ul class="menu">
-            <li><a href="#">Ăn sáng</a></li>
-            <li><a href="#">Ăn trưa</a></li>
-            <li><a href="#">Ăn tối</a></li>
-            <li><a href="#">Đồ uống</a></li>
+            <li><a class="menu-link" href="#an-sang" data-target="an-sang">Ăn sáng</a></li>
+            <li><a class="menu-link" href="#an-trua" data-target="an-trua">Ăn trưa</a></li>
+            <li><a class="menu-link" href="#an-toi" data-target="an-toi">Ăn tối</a></li>
+            <li><a class="menu-link" href="#do-uong" data-target="do-uong">Đồ uống</a></li>
         </ul>
     </nav>
         <header class="header">
-        <h1>Thực đơn nổi bật</h1>
+        <h1 id="page-title">Thực đơn nổi bật</h1>
     </header>
 
     <main class="flex-container">
+    <div class="menu-section" id="thuc-don" style="display: none;">
+        <p style="grid-column: 1/-1; text-align: center;">Chưa có thực đơn nổi bật</p>
+    </div>
+
+
+    <div class="menu-section" id="an-sang" style="display: contents;">
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=500&q=80" alt="Bánh mì trứng" width="200" height="200">
+                <h2>01. Bánh mì trứng</h2>
+                <p>25000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=500&q=80" alt="Phở bò" width="200" height="200">
+                <h2>02. Phở bò</h2>
+                <p>45000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=500&q=80" alt="Xôi gà" width="200" height="200">
+                <h2>03. Xôi gà</h2>
+                <p>30000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=80" alt="Cháo gà" width="200" height="200">
+                <h2>04. Cháo gà</h2>
+                <p>30000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=500&q=80" alt="Trứng ốp la" width="200" height="200">
+                <h2>05. Trứng ốp la</h2>
+                <p>28000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Bánh cuốn" width="200" height="200">
+                <h2>06. Bánh cuốn</h2>
+                <p>35000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+    </div>
+
+        <div class="menu-section" id="an-trua" style="display: contents;">
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eazed?auto=format&fit=crop&w=500&q=80" alt="Cơm gà" width="200" height="200">
+                <h2>01. Cơm gà</h2>
+                <p>55000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=500&q=80" alt="Bún chả" width="200" height="200">
+                <h2>02. Bún chả</h2>
+                <p>50000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=500&q=80" alt="Mì xào bò" width="200" height="200">
+                <h2>03. Mì xào bò</h2>
+                <p>50000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=80" alt="Cơm rang dưa bò" width="200" height="200">
+                <h2>04. Cơm rang dưa bò</h2>
+                <p>50000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=80" alt="Gỏi cuốn" width="200" height="200">
+                <h2>05. Gỏi cuốn</h2>
+                <p>35000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=500&q=80" alt="Salad gà" width="200" height="200">
+                <h2>06. Salad gà</h2>
+                <p>45000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+    </div>
+
+        <div class="menu-section" id="an-toi" style="display: contents;">
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=80" alt="Lẩu hải sản" width="200" height="200">
+                <h2>01. Lẩu hải sản</h2>
+                <p>180000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=500&q=80" alt="Cá kho tộ" width="200" height="200">
+                <h2>02. Cá kho tộ</h2>
+                <p>65000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=500&q=80" alt="Canh chua cá" width="200" height="200">
+                <h2>03. Canh chua cá</h2>
+                <p>55000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Thịt kho trứng" width="200" height="200">
+                <h2>04. Thịt kho trứng</h2>
+                <p>65000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=500&q=80" alt="Rau muống xào tỏi" width="200" height="200">
+                <h2>05. Rau muống xào tỏi</h2>
+                <p>35000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+        <div class="card-layer">
+            <div class="card-main">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=500&q=80" alt="Cơm gia đình" width="200" height="200">
+                <h2>06. Cơm gia đình</h2>
+                <p>120000đ</p>
+                <button>Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="menu-section" id="do-uong" style="display: contents;">
         <div class="card-layer">
             <div class="card-main">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYPzW-mf0H9oDRZm_FX7NWNWvzVnurkIqi1wzhKhhckg&s=10" alt="Cà phê" width="200" height="200">
@@ -79,6 +255,23 @@
             </div>
         </div>
     </main>
+
+    <script>
+        document.querySelectorAll('.menu-link').forEach(link => {
+            link.addEventListener('click', function (event) {
+                document.querySelectorAll('.menu-section').forEach(section => {
+                    section.style.display = 'none';
+                });
+
+                const activeSection = document.getElementById(this.dataset.target);
+                if (activeSection) {
+                    activeSection.style.display = 'contents';
+                }
+
+                document.getElementById('page-title').textContent = this.textContent;
+            });
+        });
+    </script>
 
 </body>
 </html>
