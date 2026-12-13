@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>To-do list</title>
+    <link rel="stylesheet" href="todo.css">
+    <script src="todo.js" defer></script>
+</head>
+<body>
+    <main class="app">
+        <h1>To-do list</h1>
+
+        <form id="taskForm">
+            <label class="sr-only" for="taskTitle">Task</label>
+            <input id="taskTitle" name="title" type="text" maxlength="120" placeholder="Add a task..." required>
+
+            <label class="sr-only" for="taskDueDate">Due date</label>
+            <input id="taskDueDate" name="dueDate" type="date">
+
+            <label class="sr-only" for="taskPriority">Priority</label>
+            <select id="taskPriority" name="priority">
+                <option value="high">High priority</option>
+                <option value="medium" selected>Medium priority</option>
+                <option value="low">Low priority</option>
+            </select>
+
+            <button type="submit">Add</button>
+        </form>
+        <p id="formMessage" role="status" aria-live="polite"></p>
+
+        <section aria-labelledby="tasksHeading">
+            <div class="list-heading">
+                <h2 id="tasksHeading">Tasks <span id="visibleCount">0</span></h2>
+                <label for="sortTasks">Sort:
+                    <select id="sortTasks">
+                        <option value="priority">Priority</option>
+                        <option value="dueDate">Due date</option>
+                        <option value="newest">Recently added</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Task</th>
+                            <th scope="col">Due date</th>
+                            <th scope="col">Priority</th>
+                            <th scope="col">Status</th>
+                            <th scope="col"><span class="sr-only">Actions</span></th>
+                        </tr>
+                    </thead>
+                    <tbody id="taskRows"></tbody>
+                </table>
+                <p id="emptyState">No tasks yet.</p>
+                
+            </div>
+        </section>
+    </main>
+</body>
+</html>
